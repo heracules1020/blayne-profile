@@ -1,0 +1,1 @@
+self.__REACT_LOADABLE_MANIFEST={"_app.jsx -> react-animated-cursor":{id:4077,files:["static/chunks/588.d06ba1787f5b181f.js"]}};
